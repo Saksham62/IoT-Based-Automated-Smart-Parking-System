@@ -205,6 +205,12 @@ The current configuration uses:
 
 The fee is rounded up to the next half-hour interval after applying the minimum duration.
 
+## Project Demonstration
+
+Watch the complete working demonstration of the robotic arm:
+
+[**▶ Watch Project Demonstration**](https://drive.google.com/file/d/1bwqR6SRub9Mc3XWPAelhyuWbkep6dK4U/view?usp=drive_link)
+
 ## Future Improvements
 
 - Mobile-based parking slot reservation.
